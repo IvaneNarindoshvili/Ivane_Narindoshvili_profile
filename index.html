@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ivane Narindoshvili | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <canvas id="space"></canvas>
+
+    <header>
+      <div><b>Ivane Narindoshvili</b></div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Websites</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="profile">
+        <h1>Frontend Developer</h1>
+        <p>Age: 18 • Computer Science Student</p>
+
+        <img id="avatar" src="va.jpg" />
+
+        <button class="ai-btn" onclick="openAI()">Ask AI About Me</button>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+
+      <p>
+        I am Ivane Narindoshvili, an 18-year-old student studying Computer
+        Science at Alte University. I am highly interested in software
+        development, programming, and modern technologies.
+      </p>
+
+      <p>
+        Before starting my university studies, I worked as a coding instructor,
+        where I taught beginner students HTML, CSS, and JavaScript.
+      </p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+
+      <div class="skill">
+        <span>HTML</span>
+        <div class="bar"><div class="fill" data="100"></div></div>
+      </div>
+
+      <div class="skill">
+        <span>CSS</span>
+        <div class="bar"><div class="fill" data="100"></div></div>
+      </div>
+
+      <div class="skill">
+        <span>JavaScript</span>
+        <div class="bar"><div class="fill" data="100"></div></div>
+      </div>
+
+      <div class="skill">
+        <span>Python</span>
+        <div class="bar"><div class="fill" data="78"></div></div>
+      </div>
+
+      <div class="skill">
+        <span>C++</span>
+        <div class="bar"><div class="fill" data="30"></div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>My Websites</h2>
+
+      <div class="projects">
+        <a
+          class="card"
+          target="_blank"
+          href="https://aloalo123321.github.io/hospital-site-by-vanonarindoshvili1/"
+        >
+          Hospital Website
+        </a>
+
+        <a
+          class="card"
+          target="_blank"
+          href="https://aloalo123321.github.io/home-buy-site-by-vanonarindoshvili/"
+        >
+          Real Estate Website
+        </a>
+
+        <a
+          class="card"
+          target="_blank"
+          href="https://aloalo123321.github.io/travel-company-by-vanonarindoshvili/index.html"
+        >
+          Travel Website
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+
+      <p>Email: narindoshviliivane@gmail.com</p>
+      <p>LinkedIn: Ivane Narindoshvili</p>
+      <p>Github: Ivane Narindoshvili</p>
+    </section>
+
+    <footer>© 2026 Ivane Narindoshvili</footer>
+
+    <div id="popup" class="popup hidden">
+      <div class="popup-box">
+        <h3>Ask AI</h3>
+
+        <button onclick="answer('age')">How old are you?</button>
+        <button onclick="answer('study')">Where do you study?</button>
+        <button onclick="answer('skills')">What are your skills?</button>
+        <button onclick="answer('goal')">What is your goal?</button>
+
+        <p id="result"></p>
+
+        <button onclick="closeAI()">Close</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
